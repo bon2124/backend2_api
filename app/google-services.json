@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "451281408997",
+    "firebase_url": "https://diary24-c0585-default-rtdb.firebaseio.com",
+    "project_id": "diary24-c0585",
+    "storage_bucket": "diary24-c0585.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:451281408997:android:e1f76a1b8094a13bcd150c",
+        "android_client_info": {
+          "package_name": "com.example.diary245"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCX4KZFSP8mfbHiY4b1I7yZV2YO4M4R30w"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
